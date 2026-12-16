@@ -28,8 +28,8 @@ suppressPackageStartupMessages({
   library(scales)
 })
 
-tab_dir <- "../ENA_papa_prescriptivo/outputs/R/tablas"
-fig_dir <- "../ENA_papa_prescriptivo/outputs/R/figuras"
+tab_dir <- "../outputs/R/tablas"
+fig_dir <- "../outputs/R/figuras"
 
 leer_tab <- function(f) read_csv(file.path(tab_dir, f), show_col_types = FALSE)
 ```

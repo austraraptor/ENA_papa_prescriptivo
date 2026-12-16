@@ -16,8 +16,8 @@ suppressPackageStartupMessages({
   library(plotly)
 })
 
-tab_dir <- "../ENA_papa_prescriptivo/outputs/R/tablas"
-fig_dir <- "../ENA_papa_prescriptivo/outputs/R/figuras"
+tab_dir <- "../outputs/R/tablas"
+fig_dir <- "../outputs/R/figuras"
 ```
 
 ## 1. Distribución y Heterogeneidad del Rendimiento de Papa

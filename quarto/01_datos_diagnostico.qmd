@@ -18,8 +18,8 @@ suppressPackageStartupMessages({
   library(knitr)
 })
 
-raiz_datos <- "../ENA_papa_prescriptivo/data"
-raiz_tablas <- "../ENA_papa_prescriptivo/outputs/R/tablas"
+raiz_datos <- "../data"
+raiz_tablas <- "../outputs/R/tablas"
 ```
 
 ## Resumen del Diagnóstico

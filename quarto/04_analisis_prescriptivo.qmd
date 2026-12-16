@@ -16,8 +16,8 @@ suppressPackageStartupMessages({
   library(DT)
 })
 
-tab_dir <- "../ENA_papa_prescriptivo/outputs/R/tablas"
-fig_dir <- "../ENA_papa_prescriptivo/outputs/R/figuras"
+tab_dir <- "../outputs/R/tablas"
+fig_dir <- "../outputs/R/figuras"
 ```
 
 ## 1. El Reto Prescriptivo: ¿Qué Hacer con S/ 50 Millones?

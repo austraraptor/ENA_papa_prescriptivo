@@ -17,7 +17,7 @@ suppressPackageStartupMessages({
   library(scales)
 })
 
-ruta_json <- "../ENA_papa_prescriptivo/outputs/R/resumen_R.json"
+ruta_json <- "../outputs/R/resumen_R.json"
 resumen <- if (file.exists(ruta_json)) fromJSON(ruta_json) else list()
 ```
 

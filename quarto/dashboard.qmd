@@ -19,7 +19,7 @@ suppressPackageStartupMessages({
   library(scales)
 })
 
-tab_dir <- "../ENA_papa_prescriptivo/outputs/R/tablas"
+tab_dir <- "../outputs/R/tablas"
 
 # Cargar tablas oficiales
 alerta_2026  <- read_csv(file.path(tab_dir, "alerta_2026.csv"), show_col_types = FALSE)
