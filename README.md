@@ -1,6 +1,6 @@
 # Analítica prescriptiva del rendimiento de papa (ENA 2015–2025) — R y Julia
 
-Autor: Rodrigo Claudio Rosas Tuni — FINESI, UNA Puno.
+Autores: David Leon Callohuanca Condori, Jerson Romario Gomez Cahuana, Yonhel Mamani Cruz, Edilberto Wilson Mamani Emanuel, Cliver Daniel Mamani Huatta y Rodrigo Claudio Rosas Tuni.
 
 Reto: con S/ 50 millones por campaña, decidir en qué departamentos y en qué palancas
 (riego, semilla certificada, asistencia técnica, crédito) invertir para obtener el mayor valor
